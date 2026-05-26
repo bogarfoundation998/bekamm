@@ -1,0 +1,6 @@
+{
+  "name": "Bebek Ayam (BEKAM)",
+  "description": "Aplikasi jualan makanan lengkap dengan keranjang belanja, voucher promo, live tracking pengiriman, dan admin dashboard terintegrasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
